@@ -1,0 +1,19 @@
+TÍTULO DO PROJETO
+Agente de IA para Organização de Tarefas com Trello
+
+NOME SUGERIDO DO REPOSITÓRIO
+agente-ia-tarefas-trello
+
+DESCRIÇÃO CURTA DO REPOSITÓRIO
+Agente de IA desenvolvido em Python com Google ADK e Gemini para organizar tarefas em um quadro Trello por meio de conversas. Cria, lista, movimenta e remove tarefas automaticamente.
+
+DESCRIÇÃO PARA A ENTREGA NA DIO
+Desenvolvi um agente de inteligência artificial em Python utilizando o Google Agent Development Kit (ADK), o modelo Gemini e a biblioteca py-trello para organizar tarefas em um quadro Trello por meio de uma conversa.
+
+O agente consulta a data atual, pergunta quais são as atividades do dia e cria um card para cada tarefa, registrando nome, descrição e data de vencimento. Também permite listar todas as tarefas ou filtrar por status, além de movimentar os cards entre as listas A fazer, Em andamento e Concluído.
+
+Como melhoria em relação ao projeto-base, implementei a normalização dos status, permitindo reconhecer diferentes formas de escrita, inclusive variações com e sem acentuação, como “concluído” e “concluido”. Também implementei a ferramenta de remoção de tarefas, centralizei a conexão com o Trello e ampliei o tratamento de erros.
+
+O repositório contém o código-fonte, o arquivo requirements.txt, o modelo .env.exemplo, testes auxiliares e um README com as instruções de instalação, configuração e execução.
+
+A integração com o Trello deve ser validada com as credenciais pessoais do usuário, conforme as orientações do README.
